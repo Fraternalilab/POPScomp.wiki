@@ -5,4 +5,4 @@ Soon to come:
 - How to download and run the POPScomp Docker image
 - How to download or clone, install and run the POPScomp GitHub release.
 - General remarks on the software organisation
-- References
+- References, Copyright, Authors and License
