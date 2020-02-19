@@ -1,1 +1,47 @@
-To be continued ...
+### POPScomp Source Code
+Download the latest POPScomp release
+```html
+https://github.com/Fraternalilab/POPScomp/releases/latest
+```
+Assuming the latest version is 3.1.1, download the *tar.gz* file and unpack it
+```shell
+wget https://github.com/Fraternalilab/POPScomp/archive/v3.1.1.tar.gz
+tar -zxvf POPScomp-3.1.1.tar.gz
+cd POPScomp-3.1.1
+```
+
+### POPSC
+Compile the POPSC pogram, which will be in *src/pops*
+```shell
+cd POPSC
+./bootstrap
+./configure
+make
+```
+Install the *pops* program (with root or sudo privileges)
+```shell
+make install
+```
+or create a symbolic link to it
+```
+ln -s <path_to_POPScomp>/POPSC/src/pops /usr/local/bin/pops
+```
+
+## POPSR
+You need to have the XML and Z libraries installed, both the base package and
+the development package. In the POPScomp root directory:
+```shell
+R CMD build POPSR
+R CMD INSTALL POPSR
+```
+This step installs the *popscomp.R* function and others as loadable library *POPSR*.
+
+## Shiny App
+You may run the Shiny app from RStudio. Open the file POPScomp/POPSR/inst/popsr/app.R
+in RStudio and press button *Run App*. That launches the Shiny interface and you are
+ready to pops. In case library packages are missing (all required libraries are listed
+at the top of *app.R*) install them via
+```r
+install.packages(<package_name>)
+``` 
+
