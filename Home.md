@@ -1,7 +1,7 @@
 Welcome to the POPScomp wiki!
 
 - How to download and run the [POPScomp Docker image](https://github.com/Fraternalilab/POPScomp/wiki/POPScomp-Docker-Image)
-- How to download/clone and install the [POPScomp source code](https://github.com/Fraternalilab/POPScomp/wiki/POPScomp-Install)
+- How to download/clone and install the [POPScomp source code](https://github.com/Fraternalilab/POPScomp/wiki/POPScomp-Installation)
 
 Soon to come:
 - How to use the POPScomp server
