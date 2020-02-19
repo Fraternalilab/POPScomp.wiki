@@ -30,7 +30,7 @@ Open a Web browser and enter the following URL address:
 http://localhost:8787/
 ```
 That opens a login screen on the browser.
-Type *rstudio* in the user field and what your above <my_passwd> in the password field.
+Type *rstudio* in the user field and your above <my_passwd> in the password field.
 You should see the POPScomp interface.
 If in doubt, compare it to the interface of the [POPScomp server](http:popscomp.org:3838).
 
