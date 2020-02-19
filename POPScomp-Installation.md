@@ -9,6 +9,10 @@ wget https://github.com/Fraternalilab/POPScomp/archive/v3.1.1.tar.gz
 tar -zxvf POPScomp-3.1.1.tar.gz
 cd POPScomp-3.1.1
 ```
+AAlternatively, clone the GitHub repository, accepting the caveats of a development version
+```bash
+git clone https://github.com/Fraternalilab/POPScomp
+```
 
 ### POPSC
 Compile the POPSC pogram, which will be in *src/pops*
