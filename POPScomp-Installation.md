@@ -32,8 +32,9 @@ ln -s <path_to_POPScomp>/POPSC/src/pops /usr/local/bin/pops
 ```
 
 ## POPSR
-You need to have the XML and Z libraries installed, both the base package and
-the development package. In the POPScomp root directory:
+You need to have the XML and Z libraries installed on your operating system,
+both the base package and the development package.
+In the POPScomp root directory:
 ```shell
 R CMD build POPSR
 R CMD INSTALL POPSR
