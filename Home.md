@@ -1,4 +1,4 @@
-Welcome to the POPScomp wiki!
+Welcome to the POPScomp Wiki!
 
 There are 3 ways to run POPScomp, which are explained in separate How-to pages of this Wiki
 (see links below).
