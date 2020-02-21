@@ -23,6 +23,8 @@ docker images
 docker run -e USERID=1000 -e PASSWORD=<my_passwd> --rm -p 8787:8787 4326210b7293
 ```
 Use your own USERID and choose your own password as <my_passwd>.
+The '8787' is the port number under which the application runs on your computer.
+The last number (here '4326210b7293') is the 'IMAGE ID' that has been listed under 'docker images'.
 
 ## Access POPScomp App
 Open a Web browser and enter the following URL address:
