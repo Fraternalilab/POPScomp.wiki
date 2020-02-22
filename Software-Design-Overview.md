@@ -6,7 +6,8 @@ A detailed description of POPSC is given in [Software Design POPSC](https://gith
 
 ### POPSR
 An R-package containing routines to process input PDB structures and to plot result data.
-The core function *popscomp.R* splits complexes into single chains and creates all possible chain pairs.
+The core function *popscomp.R* detects whether the input structure is a complex, splits complexes into single chains, creates all possible chain pairs and runs 'pops' over those newly created single- and paired-chain structures.
 
 ### Shiny App
-
+The R Shiny App provides a convenient interface to the PDB database, the POPSC program and the POPSR functions.
+It runs 'pops' over the input structure, launches *popscomp.R* and shows the ouput SASA tables. Download buttons are provided for individual tables and for the bundled output as *tar* file. 
