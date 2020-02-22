@@ -11,5 +11,5 @@ Installation from source code is more involved, but a confident coder should hav
 3. How to download/clone and install from [POPScomp source code](https://github.com/Fraternalilab/POPScomp/wiki/POPScomp-Installation)
 
 - [About POPScomp](https://github.com/Fraternalilab/POPScomp/wiki/About-POPScomp): References, Copyright, Authors and License
-- General remarks on POPScomp's [software design](https://github.com/Fraternalilab/POPScomp/wiki/Software-Design-Overview)
+- POPScomp's [software design overview](https://github.com/Fraternalilab/POPScomp/wiki/Software-Design-Overview)
 
