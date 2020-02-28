@@ -6,7 +6,7 @@ You need to install *Docker* on your operating system.
 
 ## Downloading
 ```shell
-docker pull eu.gcr.io/high-hue-217311/popscomp:3.1.2
+docker pull eu.gcr.io/high-hue-217311/popscomp:latest
 ```
 
 ## List Docker images
