@@ -3,11 +3,11 @@ Download the latest POPScomp release
 ```html
 https://github.com/Fraternalilab/POPScomp/releases/latest
 ```
-Assuming the latest version is 3.1.1, download the *tar.gz* file and unpack it
+Assuming the latest version is x.y.z, download the *tar.gz* file and unpack it
 ```shell
-wget https://github.com/Fraternalilab/POPScomp/archive/v3.1.1.tar.gz
-tar -zxvf POPScomp-3.1.1.tar.gz
-cd POPScomp-3.1.1
+wget https://github.com/Fraternalilab/POPScomp/archive/vx.y.z.tar.gz
+tar -zxvf POPScomp-x.y.z.tar.gz
+cd POPScomp-x.y.z
 ```
 Alternatively, clone the GitHub repository, accepting the caveats of a development version
 ```bash
