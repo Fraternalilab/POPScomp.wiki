@@ -15,7 +15,7 @@ docker images
 ```
 ```txt
 -># REPOSITORY                             TAG                 IMAGE ID            CREATED             SIZE
-->eu.gcr.io/high-hue-217311/popscomp     3.1.2               4326210b7293        6 minutes ago       1.94GB
+->eu.gcr.io/high-hue-217311/popscomp       latest              4326210b7293        6 minutes ago       1.94GB
 ```
 
 ## Initialise *Docker* container
