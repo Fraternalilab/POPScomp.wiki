@@ -2,7 +2,7 @@
 Think of *Docker* as a minimal virtual machine that runs only the processes that are needed for a given application, here POPScomp.
 
 ## Prerequisites
-You need to install *Docker* on your operating system.  
+You need to have *Docker* installed on your operating system.  
 
 ## Downloading
 ```shell
