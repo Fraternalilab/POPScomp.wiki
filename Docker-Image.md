@@ -24,13 +24,17 @@ Use your own USERID and choose your own password as <my_passwd>.
 The '8787' is the port number under which the application runs on your computer.
 The last number (here '4326210b7293') is the 'IMAGE ID' that has been listed under 'docker images'.
 
-## Access POPScomp App
+## Accessing the POPScomp App
 Open a Web browser and enter the following URL address:
 ```html
 http://localhost:8787/
 ```
 That opens a login screen on the browser.
 Type *rstudio* in the user field and your above <my_passwd> in the password field.
+
+## Running Pthe OPScomp App
+The top left window of RStudio shows the code of 'app.R'.
+Press the 'Run App' field on the top right side of that window.
 You should see the POPScomp interface.
 If in doubt, compare it to the interface of the [POPScomp server](http:popscomp.org:3838).
 
