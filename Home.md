@@ -7,8 +7,8 @@ The Docker image requires some basic installation steps and runs POPScomp on you
 Installation from source code is more involved, but a confident coder should have no difficulties with the decribed steps.
 
 1. How to use the [POPScomp server](https://github.com/Fraternalilab/POPScomp/wiki/Server)
-2. How to download and run the [POPScomp Docker image](https://github.com/Fraternalilab/POPScomp/wiki/POPScomp-Docker-Image)
-3. How to download/clone and install from [POPScomp source code](https://github.com/Fraternalilab/POPScomp/wiki/POPScomp-Installation)
+2. How to download and run the [POPScomp Docker image](https://github.com/Fraternalilab/POPScomp/wiki/Docker-Image)
+3. How to download/clone and install from [POPScomp source code](https://github.com/Fraternalilab/POPScomp/wiki/Installation)
 
 - [About POPScomp](https://github.com/Fraternalilab/POPScomp/wiki/About-POPScomp): References, Copyright, Authors and License
 - POPScomp's [software design overview](https://github.com/Fraternalilab/POPScomp/wiki/Software-Design-Overview)
