@@ -1,21 +1,21 @@
 ### POPScomp Source Code
-Download the latest POPScomp release
+Download the latest POPScomp release.
 ```html
 https://github.com/Fraternalilab/POPScomp/releases/latest
 ```
-Assuming the latest version is x.y.z, download the *tar.gz* file and unpack it
+Assuming the latest version is x.y.z, download the *tar.gz* file and unpack it.
 ```shell
 wget https://github.com/Fraternalilab/POPScomp/archive/vx.y.z.tar.gz
 tar -zxvf POPScomp-x.y.z.tar.gz
 cd POPScomp-x.y.z
 ```
-Alternatively, clone the GitHub repository, accepting the caveats of a development version
+Alternatively, clone the GitHub repository, accepting the caveats of a development version.
 ```bash
 git clone https://github.com/Fraternalilab/POPScomp
 ```
 
 ### POPSC
-Compile the POPSC pogram, which will be in *src/pops*
+Compile the POPSC pogram, which will be in *src/pops*.
 ```shell
 cd POPSC
 ./bootstrap
@@ -26,7 +26,7 @@ Install the *pops* program (with root or sudo privileges)
 ```shell
 make install
 ```
-or create a symbolic link to it
+or create a symbolic link to it.
 ```
 ln -s <path_to_POPScomp>/POPSC/src/pops /usr/local/bin/pops
 ```
