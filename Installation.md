@@ -21,7 +21,7 @@ cd POPSC
 ./bootstrap
 ./configure
 make
-```
+``` 
 Install the *pops* program (with root or sudo privileges)
 ```shell
 make install
@@ -30,6 +30,15 @@ or create a symbolic link to it.
 ```
 ln -s <path_to_POPScomp>/POPSC/src/pops /usr/local/bin/pops
 ```
+After this step, a bare *pops* call anywhere on the command line should work and return the help output.
+In case *pops* is not executable on the command line, the POPScomp app you will not work,
+instead it will create the following type of warnings:
+```
+Warning in system(command) : error in running command
+tail: cannot open '/tmp/POPScomp_b0238b38976d6ab207c98c364f5918bb/*.iso.rpopsAtom' for reading: No such file or directory
+```
+If those warnings appear, please go back to the previous step and make sure the *pops* binary is working and in a
+binary path that is recognised by the operating system ($PATH).
 
 ## POPSR
 You need to have the XML and Z libraries installed on your operating system,
