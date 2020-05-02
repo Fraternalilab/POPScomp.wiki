@@ -4,16 +4,16 @@ Think of *Docker* as a minimal virtual machine that runs only the processes that
 ## Prerequisites
 You need to have *Docker* installed on your operating system.  
 
-## Downloading
+## Downloading (3.1.4 is an example, please check what the latest release version is!)
 ```shell
-docker pull popscomp/popscomp:latest
+docker pull popscomp/popscomp:3.1.4
 ```
 
 ## List Docker images
 ```shell
 docker images
-## REPOSITORY                               TAG                 IMAGE ID            CREATED             SIZE
-## jkleinj/popscomp       latest            4326210b7293        6 minutes ago       1.94GB
+## REPOSITORY             TAG              IMAGE ID            CREATED             SIZE
+## jkleinj/popscomp       3.1.4            4326210b7293        6 minutes ago       1.94GB
 ```
 
 ## Initialise *Docker* container
