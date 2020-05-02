@@ -5,7 +5,7 @@ Think of *Docker* as a minimal virtual machine that runs only the processes that
 You need to have *Docker* installed on your operating system.  
 
 ## Downloading
-(3.1.4 is an example, please check what the latest release version is!)
+Tag '3.1.4' is an example, please replace withthe latest release version!
 ```shell
 docker pull popscomp/popscomp:3.1.4
 ```
