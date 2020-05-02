@@ -6,7 +6,7 @@ You need to have *Docker* installed on your operating system.
 
 ## Downloading
 ```shell
-docker pull jkleinj/popscomp:latest
+docker pull popscomp/popscomp:latest
 ```
 
 ## List Docker images
