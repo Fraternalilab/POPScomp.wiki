@@ -12,8 +12,8 @@ docker pull popscomp/popscomp:3.1.4
 ## List Docker images
 ```shell
 docker images
-## REPOSITORY         TAG     IMAGE ID       CREATED         SIZE
-## jkleinj/popscomp   3.1.4   4326210b7293   6 minutes ago   1.94GB
+## REPOSITORY          TAG     IMAGE ID       CREATED         SIZE
+## popscomp/popscomp   3.1.4   4326210b7293   6 minutes ago   1.94GB
 ```
 
 ## Initialise *Docker* container
