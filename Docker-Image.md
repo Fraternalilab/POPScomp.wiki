@@ -1,23 +1,23 @@
 ## What is *Docker*?
-Think of *Docker* as a minimal virtual machine that runs only the processes that are needed for a given application, here POPScomp.
+Think of a *Docker* container as a minimal virtual machine that runs only the processes that are needed for a given application, here POPScomp.
 
 ## Prerequisites
 You need to have *Docker* installed on your operating system.  
 
-## Downloading
+## Downloading the *Docker* image
 Tag '3.1.4' is an example, please replace with the latest release version!
 ```shell
 docker pull popscomp/popscomp:3.1.4
 ```
 
-## List Docker images
+## List local *Docker* images
 ```shell
 docker images
 ## REPOSITORY          TAG     IMAGE ID       CREATED         SIZE
 ## popscomp/popscomp   3.1.4   4326210b7293   6 minutes ago   1.94GB
 ```
 
-## Initialise *Docker* container
+## Initialise the POPScomp *Docker* container
 ```shell
 docker run -e USERID=1000 -e PASSWORD=<my_passwd> --rm -p 8787:8787 4326210b7293
 ```
