@@ -2,9 +2,11 @@
 Think of a *Docker* container as a minimal virtual machine that runs only the processes that are needed for a given application, here POPScomp.
 
 ## Prerequisites
-You need to have *Docker* installed on your operating system.  
+You need to have *Docker* installed on your computer.  
 
 ## Downloading the *Docker* image
+You can now pull the POPScomp image from the *Docker Hub*
+(https://hub.docker.com/u/popscomp) to your computer.
 Tag '3.1.4' is an example, please replace with the latest release version!
 ```shell
 docker pull popscomp/popscomp:3.1.4
