@@ -27,7 +27,7 @@ Use your own USERID and choose your own password as <my_passwd>.
 The '8787' is the port number under which the application runs on your computer.
 The last number (here '4326210b7293') is the 'IMAGE ID' that has been listed under 'docker images'.
 
-## Accessing the POPScomp App
+## Accessing the POPScomp *Shiny* App
 Open a Web browser and enter the following URL address:
 ```html
 http://localhost:8787/
