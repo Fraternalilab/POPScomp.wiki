@@ -1,5 +1,5 @@
 ## What is *Docker*?
-Think of a *Docker* container as a minimal virtual machine that runs only the processes that are needed for a given application, here POPScomp.
+Think of a *Docker* container as a minimal virtual machine that runs only the processes that are needed for a given application, here POPScomp. The advantage of using *Docker* is that you can run the software on your own computer without having to go through a multi-step installation procedure. It suffices to download and run the *docker* image.
 
 ## Prerequisites
 You need to have *Docker* installed on your computer.  
