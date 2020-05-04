@@ -35,7 +35,7 @@ http://localhost:8787/
 That opens a login screen on the browser.
 Type *rstudio* in the user field and your above <my_passwd> in the password field.
 
-## Running the POPScomp App
+## Running the POPScomp *Shiny* App
 The top left window of RStudio shows the code of 'app.R'.
 Press the 'Run App' field on the top right side of that window.
 You should see the POPScomp interface.
