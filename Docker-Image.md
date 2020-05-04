@@ -39,5 +39,6 @@ Type *rstudio* in the user field and your above <my_passwd> in the password fiel
 The top left window of RStudio shows the code of 'app.R'.
 Press the 'Run App' field on the top right side of that window.
 You should see the POPScomp interface.
-If in doubt, compare it to the interface of the [POPScomp server](http:popscomp.org:3838).
+If in doubt, compare it to the interface and functionality of the [POPScomp server](http:popscomp.org:3838),
+which runs the same software.
 
