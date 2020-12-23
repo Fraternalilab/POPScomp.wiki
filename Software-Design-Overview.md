@@ -10,7 +10,7 @@ The core function *popscomp.R* detects whether the input structure is a complex,
 
 ### Shiny App
 The R Shiny App provides a convenient interface to the PDB database, the POPSC program and the POPSR functions.
-It runs 'pops' over the input structure, launches *popscomp.R* and shows the ouput SASA tables. Download buttons are provided for individual tables and for the bundled output as *tar* file.
+It runs 'pops' over the input structure, launches *popscomp.R* and shows the output SASA tables. Download buttons are provided for individual tables and for the bundled output as *tar* file.
 
 The output directory of the Shiny App is /tmp/POPScomp_\<random\>, where \<random\> is initialised at the start
 of the application. At the end of the run, the output directory is being zipped to provide a single file
