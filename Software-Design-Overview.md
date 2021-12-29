@@ -15,4 +15,3 @@ It runs 'pops' over the input structure, launches *popscomp.R* and shows the out
 The output directory of the Shiny App is /tmp/POPScomp_\<random\>, where \<random\> is initialised at the start
 of the application. At the end of the run, the output directory is being zipped to provide a single file
 for downloading. All relevant output files can be viewed and downloaded via the App.
-Therefore, users may access the output directly, but it is in principle not required.
