@@ -6,26 +6,26 @@ You need to have *Docker* installed on your computer.
 
 ## Downloading the POPScomp *Docker* image
 You can now pull the POPScomp image from the *Docker Hub*
-(https://hub.docker.com/u/popscomp) to your computer.
-Tag '3.1.4' is an example, please replace that with the latest release version number!
+(https://hub.docker.com/repository/docker/jkleinj150999/popscomp/) to your computer.
+Tag 'newest' is an example, please replace that with the latest tag name if different!
 ```shell
-docker pull popscomp/popscomp:3.1.4
+docker pull jkleinj150999/popscomp:newest
 ```
 
 ## List local *Docker* images
 ```shell
 docker images
-## REPOSITORY          TAG     IMAGE ID       CREATED         SIZE
-## popscomp/popscomp   3.1.4   4326210b7293   6 minutes ago   1.94GB
+## REPOSITORY               TAG      IMAGE ID       CREATED         SIZE
+## jkleinj150999/popscomp   newest   43fb4b2e1970   6 minutes ago   2.83GB
 ```
 
 ## Initialise the POPScomp *Docker* container
 ```shell
-docker run -e USERID=1000 -e PASSWORD=<my_passwd> --rm -p 8787:8787 4326210b7293
+docker run -e USERID=1000 -e PASSWORD=<my_passwd> --rm -p 8787:8787 43fb4b2e1970
 ```
 Use your own USERID and choose your own password as <my_passwd>.
 The '8787' is the port number under which the application runs on your computer.
-The last number (here '4326210b7293') is the 'IMAGE ID' that has been listed under 'docker images'.
+The last number (here '43fb4b2e1970') is the 'IMAGE ID' that has been listed under 'docker image ls'.
 
 ## Accessing the POPScomp *Shiny* App
 Open a Web browser and enter the following URL address:
@@ -34,12 +34,4 @@ http://localhost:8787/
 ```
 That opens a login screen on the browser.
 Type *rstudio* in the user field and your above <my_passwd> in the password field.
-
-## Running the POPScomp *Shiny* App
-The top left window of RStudio should show the code of 'app.R'.
-If not, open the file 'POPScomp/POPSR/inst/popsr/app.R'.
-Press the 'Run App' field on the top right side of that window.
-You should see the POPScomp interface.
-If in doubt, compare your *Shiny* App to that of the [POPScomp server](http:popscomp.org:3838),
-which runs the same software.
 
