@@ -7,7 +7,7 @@ You need to have *Docker* installed on your computer.
 ## Downloading the POPScomp *Docker* image
 You can now pull the POPScomp image from the *Docker Hub*
 (https://hub.docker.com/repository/docker/jkleinj150999/popscomp/) to your computer.
-Tag 'newest' is an example, please replace that with the latest tag name if different!
+The image tag (here 'newest') might vary between releases, please use the one referenced on Docker Hub.
 ```shell
 docker pull jkleinj150999/popscomp:newest
 ```
