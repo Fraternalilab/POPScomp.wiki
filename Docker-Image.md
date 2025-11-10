@@ -20,6 +20,16 @@ docker images
 ```
 
 ## Initialise the POPScomp *Docker* container
+The simplest way to start a container from the image is:
+```shell
+docker run -p 3838:3838 popscomp
+```
+On a Mac the equivalent comand is:
+```shell
+docker run --platform linux/amd64 -p 3838:3838 popscomp
+```
+
+For a password-protected launch of the container:
 ```shell
 docker run -e USERID=1000 -e PASSWORD=<my_passwd> --rm -p 8787:8787 43fb4b2e1970
 ```
@@ -28,10 +38,14 @@ The '8787' is the port number under which the application runs on your computer.
 The last number (here '43fb4b2e1970') is the 'IMAGE ID' that has been listed under 'docker image ls'.
 
 ## Accessing the POPScomp *Shiny* App
-Open a Web browser and enter the following URL address:
+Open a Web browser and enter the following URL address (depending what has been chosen above):
+```html
+http://localhost:3838/
+```
+or
 ```html
 http://localhost:8787/
 ```
 That opens a login screen on the browser.
-Type *rstudio* in the user field and your above <my_passwd> in the password field.
+For the passwrd-protected run, type *rstudio* in the user field and your above <my_passwd> in the password field.
 
