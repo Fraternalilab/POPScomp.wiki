@@ -66,3 +66,9 @@ at the top of *app.R*) install them via
 install.packages(<package_name>)
 ``` 
 
+The POPSR package can be installed from GitHub:
+```
+install.packages("devtools")
+devtools::install_github("https://github.com/Fraternalilab/POPScomp")
+```
+
