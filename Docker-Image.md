@@ -44,6 +44,6 @@ The POPScomp software is grafted onto the rocker/shiny image.
 ```html
 https://hub.docker.com/r/rocker/shiny
 ```
-The full installation sequence is captured in the
+The full installation sequence is prescribed in the
 [Dockerfile](https://github.com/Fraternalilab/POPScomp/blob/main/Docker/Dockerfile).
 
