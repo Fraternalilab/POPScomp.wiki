@@ -40,7 +40,7 @@ Documentation about the method, App usage and output data can be found in the Ap
 
 
 ## Reference to underlying Shiny Docker Image 
-For transparency purpose only: the POPScomp software is grafted onto the rocker/shiny image.
+The POPScomp software is grafted onto the rocker/shiny image.
 ```html
 https://hub.docker.com/r/rocker/shiny
 ```
