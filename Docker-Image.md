@@ -9,14 +9,14 @@ You can now pull the POPScomp image from the *Docker Hub*
 (https://hub.docker.com/repository/docker/jkleinj150999/popscomp/) to your computer.
 The image tag (here 'newest') might vary between releases, please use the one referenced on *Docker Hub*.
 ```shell
-docker pull jkleinj150999/popscomp:newest
+docker pull jkleinj150999/popscomp:latest
 ```
 
 ## List local *Docker* images
 ```shell
 docker images
 ## REPOSITORY               TAG      IMAGE ID       CREATED         SIZE
-## jkleinj150999/popscomp   newest   43fb4b2e1970   6 minutes ago   2.83GB
+## jkleinj150999/popscomp   latest   43fb4b2e1970   6 minutes ago   2.83GB
 ```
 
 ## Initialise the POPScomp *Docker* container
