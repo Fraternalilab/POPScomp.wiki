@@ -11,7 +11,7 @@ cd POPScomp-x.y.z
 ```
 Alternatively, clone the GitHub repository, accepting the caveats of a development version.
 ```bash
-git clone https://github.com/Fraternalilab/POPScomp
+git clone --recurse-submodules https://github.com/Fraternalilab/POPScomp.git
 ```
 
 ### POPSC
@@ -28,7 +28,7 @@ make install
 ```
 or create a symbolic link to it.
 ```
-ln -s <path_to_POPScomp>/POPSC/src/pops /usr/local/bin/pops
+sudo ln -s <path_to_POPScomp>/POPSC/src/pops /usr/local/bin/pops
 ```
 
 Adjust the path to the 'pops' binary in POPSR/inst/popsr/app.R and POPSR/R/popscomp.R .
@@ -40,6 +40,7 @@ and that should be changed to
 ```
 pops_shiny = c("/usr/local/bin/pops")
 ```
+or alternatively create the "/build/install/" path and link the "/usr/local/..." path to that.
 
 An unsuccessful call of the *pops* binary will create the following type of warnings:
 ```
