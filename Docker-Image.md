@@ -39,7 +39,7 @@ That opens the POPScomp App in your browser.
 Documentation about the method, App usage and output data can be found in the App and this Wiki.
 
 
-## Reference to underlying Shiny Docker Image 
+## Note about underlying Shiny Docker Image 
 The POPScomp software is grafted onto the rocker/shiny image.
 ```html
 https://hub.docker.com/r/rocker/shiny
