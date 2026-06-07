@@ -33,13 +33,20 @@ The latex documentation is completed by executing 'make pdf' in the
 ## Usage
 ### Command Line Parameters
 ```
+POPS* : Parameter OPtimised Surface of proteins and nucleic acids
+
 pops [--pdb ... | --pdbml ...] [OPTIONS ...]
 	 INPUT OPTIONS
-	   Input syntax is either '--pdb <name>.pdb[.gz]' or '--pdbml <name>.xml[.gz]'.
+	   Specify one format option: '--pdb', '--pdbml', '--mmcif'.
+       Input structures can be read compressed ('.gz');
+         specify '--pdb --zipped', the other formats detect compression.
+       
+	   --mmcif <MMCIF input>		(type: char  , default: void)
 	   --pdb <PDB input>		(type: char  , default: void)
 	   --pdbml <PDBML input>	(type: char  , default: void)
 	   --traj <trajectory input>	(type: char  , default: void)
 	   --zipped			(type: no_arg, default: off)
+       
 	 MODE OPTIONS
 	   --coarse			(type: no_arg, default: off)
 	   --hydrogens			(type: no_arg, default: off)
@@ -47,6 +54,7 @@ pops [--pdb ... | --pdbml ...] [OPTIONS ...]
 	   --partOcc			(type: no_arg, default: off)
 	   --rProbe <probe radius [A]>	(type: float , default: 1.4)
 	   --silent			(type: no_arg, default: off)
+       
 	 OUTPUT OPTIONS
 	   --outDirName <output dir>	(type: char  , default: NULL)
 	   --popsOut <POPS output>	(type: char  , default: pops.out)
@@ -70,13 +78,28 @@ pops [--pdb ... | --pdbml ...] [OPTIONS ...]
 	   --rout			(type: no_arg, default: off)
 	   --routPrefix <prefix>	(type: char   , default: NULL)
 	   --jsonOut			(type: no_arg, default: off)
+       
 	 INFO OPTIONS
 	   --cite			(type: no_arg, default: off)
 	   --version			(type: no_arg, default: off)
 	   --help
+
+http://popscomp.org
+
+(C) Copyright
+Copyright Holders, Authors and Maintainers
+	2002-2026 Franca Fraternali (author, maintainer)
+	2008-2026 Jens Kleinjung (author, maintainer)
+Contributors
+	2002 Kuang Lin and Valerie Hindie (translation to C)
+	2002 Luigi Cavallo (parametrisation)
+POPS* is free software and comes with ABSOLUTELY NO WARRANTY.
+You are welcome to redistribute it under certain conditions.
+Read the COPYING file for distribution details.
 ```
 
 ### Short Description of Command Line Parameters
+* mmcif : macromolecular cif format, now default in the PDB database
 * pdb : input format is the classical PDB format
 * pdbml : input format is the XML format of the PDB database
 * trajInFileName : trajectory input file
@@ -111,9 +134,11 @@ pops [--pdb ... | --pdbml ...] [OPTIONS ...]
 
 
 ## Input file formats
-POPS accepts two formats of the PDB database:
-the classical PDB format (*.pdb) using input parameter '--pdb' and the
-newer XML format (*.xml) using input parameter '--pdbml';
+POPS accepts 3 formats of the PDB database:
+- the macromolecular CIF format (*.cif) using input parameter '--cif';
+  reading CIF-formatted files is supported by the 'gemmi' library
+- the classical PDB format (*.pdb) using input parameter '--pdb'
+- the newer XML format (*.xml) using input parameter '--pdbml'
 the latter is the preferred option for forward compatibility.
 Structures are usually stored in compressed (zipped) form and
 POPS can read the compressed files directly.
