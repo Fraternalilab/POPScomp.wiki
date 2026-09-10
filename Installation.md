@@ -3,11 +3,11 @@ Download the latest POPScomp release.
 ```html
 https://github.com/Fraternalilab/POPScomp/releases/latest
 ```
-Assuming the latest version is x.y.z, download the *tar.gz* file and unpack it.
+Assuming the latest version is 'v3.4', download the *tar.gz* file and unpack it.
 ```shell
-wget https://github.com/Fraternalilab/POPScomp/archive/vx.y.z.tar.gz
-tar -zxvf POPScomp-x.y.z.tar.gz
-cd POPScomp-x.y.z
+wget https://github.com/Fraternalilab/POPScomp/archive/v3.4.tar.gz
+tar -zxvf POPScomp-3.4.tar.gz
+cd POPScomp-3.4
 ```
 Alternatively, clone the GitHub repository, accepting the caveats of a development version.
 ```bash
@@ -63,13 +63,12 @@ You may run the Shiny app from RStudio. Open the file POPScomp/POPSR/inst/popsr/
 in RStudio and press button *Run App*. That launches the Shiny interface and you are
 ready to pops. In case library packages are missing (all required libraries are listed
 at the top of *app.R*) install them via
-```r
+```{r}
 install.packages(<package_name>)
 ``` 
 
-The POPSR package can be installed from GitHub:
-```
+The POPSR package can alternatively be installed from GitHub:
+```{r}
 install.packages("devtools")
 devtools::install_github("https://github.com/Fraternalilab/POPScomp")
 ```
-
